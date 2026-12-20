@@ -1,8 +1,8 @@
-#Ouroboros
+# Ouroboros
 
 self-reference - Only past doesn't just influence the future. The future also influences the past.
 
-A Dark-inspired 3D portfolio.
+A Dark(2017 Web Series)-inspired 3D portfolio.
 
 What's inside
 Home: a 3.js cave with drifting obsidian shards and a triquetra. Its three lobes open the sections, with a time-warp transition between views.
